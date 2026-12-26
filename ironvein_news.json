@@ -5,7 +5,7 @@
       "tag": "UPDATE",
       "title": "Welcome to IronVein — Early Development Build",
       "shortDescription": "Descend into the caves solo or with friends. Mine deep veins, survive the dark, and help shape IronVein with your feedback.",
-      "imageUrl": "",
+      "imageUrl": "https://raw.githubusercontent.com/barkintfn/gameNews/refs/heads/main/iron%20vein.jpg",
       "fullBody": "Welcome to IronVein!\n\nThank you for playing this early build of our underground co-op survival horror game. We are actively building new cave biomes, tools, creatures, and multiplayer features.\n\nCURRENT HIGHLIGHTS\n- Co-op online lobbies powered by Epic Online Services, plus Solo play.\n- Destructible underground environments, mining tools, dynamite, and cave hazards.\n- Redesigned main menu, settings, and live news feed.\n\nFOUND A BUG OR HAVE AN IDEA?\nJoin our Discord server to share feedback, report issues, and follow development updates directly from the team.\n\n- DVS Interactive",
       "date": "2026-12-26",
       "actionUrl": "https://discord.gg/xvQmstwUR5",
